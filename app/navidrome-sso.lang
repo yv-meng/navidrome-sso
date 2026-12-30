@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: Navidrome 的 TOS 认证网关、访问审计与 webhook 事件入口；把媒体库/扫描/播放列表/收藏/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: Navidrome 的 TOS 认证网关、访问审计与 webhook 事件入口；把媒体库/扫描/播放列表/收藏/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: Navidrome 的 TOS 认证网关、访问审计与 webhook 事件入口；把媒体库/扫描/播放列表/收藏/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: Navidrome 的 TOS 认证网关、访问审计与 webhook 事件入口；把媒体库/扫描/播放列表/收藏/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Navidrome Music Hub"
+auth = "Awa"
+descript = "Navidrome Music Hub: TOS-authenticated gateway, access audit and webhook event bridge for Navidrome. Normalizes media, scan, playlist, favorite, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/navidrome-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
