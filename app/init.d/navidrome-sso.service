@@ -1,0 +1,22 @@
+[Unit]
+Description=Navidrome Music Hub
+After=network.target
+
+[Service]
+Type=simple
+User=navidrome-sso
+Group=navidrome-sso
+ExecStart=/usr/local/navidrome-sso/bin/navidrome-sso
+Environment=DATA_DIR=/usr/local/navidrome-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/navidrome-sso/data /usr/local/navidrome-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
