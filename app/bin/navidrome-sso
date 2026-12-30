@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/navidrome-sso/bin/gateway_server.py --app navidrome-sso --adapter navidrome
